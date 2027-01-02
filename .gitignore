@@ -38,3 +38,11 @@ dist/
 .env.*
 !.env.example
 *.pem
+node_modules/
+dist/
+.vercel/
+.output/
+.env
+.env.*
+!.env.example
+*.pem
